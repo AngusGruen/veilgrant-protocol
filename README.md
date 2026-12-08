@@ -8,6 +8,8 @@ Veilgrant lets an owner give an Agent a funded payment budget on Ethereum. The o
 
 This repository covers the recoverable V2 protocol deployed on Sepolia.
 
+Connect an agent through the [local MCP server](mcp/README.md) to read its budget, preview payments, spend authorized test vtUSD and check receipts.
+
 ## How the funding wallet stays out of a payment
 
 1. **The owner funds a grant.** The browser turns the grant terms and local secrets into Poseidon commitments. The pool records the grant and the funded note as Merkle tree leaves. The funding transaction is public and identifies the funding wallet and deposit amount.

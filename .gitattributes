@@ -1,0 +1,5 @@
+# Solidity embeds source hashes in its metadata. Preserve the released source bytes.
+/contracts/*.sol -text
+/circuits/*.circom -text
+*.wasm binary
+*.zkey binary

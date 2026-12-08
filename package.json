@@ -1,0 +1,16 @@
+{
+  "name": "veilgrant-protocol",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "verify:sepolia": "node scripts/check-sepolia.mjs" },
+  "dependencies": {
+    "circomlib": "2.0.5",
+    "circomlibjs": "0.1.7",
+    "ethers": "6.17.0",
+    "poseidon-lite": "0.3.0",
+    "snarkjs": "0.7.6",
+    "solc": "0.8.30"
+  }
+}

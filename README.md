@@ -1,8 +1,12 @@
 # Veilgrant Protocol
 
+[![Veilgrant. Pay in private. Your agent signs with a post-quantum key.](assets/veilgrant-banner.png)](https://veilgrant.com/)
+
+[Website](https://veilgrant.com/) · [X @AngusGruen](https://x.com/AngusGruen) · [Sepolia workspace](https://veilgrant.com/app/)
+
 Veilgrant lets an owner give an Agent a funded payment budget on Ethereum. The owner chooses a recipient, a budget and an expiry. When the Agent pays, the pool verifies that a valid grant covers the payment without receiving the funding wallet address, the grant commitment or the commitment of the note being spent in that payment call.
 
-This repository covers the recoverable V2 protocol deployed on Sepolia. [Try the Sepolia payment workspace](https://veilgrant.com/app/)
+This repository covers the recoverable V2 protocol deployed on Sepolia.
 
 ## How the funding wallet stays out of a payment
 
